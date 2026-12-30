@@ -1,0 +1,20 @@
+[Unit]
+Description=Minecraft Fabric Server
+After=network.target
+
+[Service]
+Type=simple
+User=minecraft
+Group=minecraft
+WorkingDirectory=/opt/minecraft
+ExecStart=/opt/minecraft/start.sh
+ExecStop=/bin/kill -SIGTERM $MAINPID
+Restart=on-failure
+RestartSec=10
+SuccessExitStatus=0 143
+
+# Optional: limit resources
+# MemoryMax=8G
+
+[Install]
+WantedBy=multi-user.target

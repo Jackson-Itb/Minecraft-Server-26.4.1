@@ -12,12 +12,14 @@ Minecraft-Server/world_nether/
 Minecraft-Server/world_the_end/
 Minecraft-Server/*.log
 Minecraft-Server/*.log.gz
+Minecraft-Server/mods-backup/
 
-# Keep the directory structure
+# Keep structure and config
 !Minecraft-Server/mods/.gitkeep
 !Minecraft-Server/config/.gitkeep
 !Minecraft-Server/logs/.gitkeep
 !Minecraft-Server/crash-reports/.gitkeep
+!Minecraft-Server/mods.json
 
 # OS / editor
 .DS_Store

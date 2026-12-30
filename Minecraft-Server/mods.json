@@ -1,0 +1,10 @@
+{
+  "minecraft_version": "26.4.1",
+  "loader": "fabric",
+  "mods": [
+    {
+      "slug": "fabric-api",
+      "comment": "Required for most Fabric mods. Add more entries like this."
+    }
+  ]
+}
