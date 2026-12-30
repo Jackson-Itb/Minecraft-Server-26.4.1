@@ -1,0 +1,26 @@
+# Minecraft server generated / runtime
+Minecraft-Server/logs/
+Minecraft-Server/crash-reports/
+Minecraft-Server/libraries/
+Minecraft-Server/versions/
+Minecraft-Server/.fabric/
+Minecraft-Server/mods/*.jar
+Minecraft-Server/*.jar
+Minecraft-Server/usercache.json
+Minecraft-Server/world/
+Minecraft-Server/world_nether/
+Minecraft-Server/world_the_end/
+Minecraft-Server/*.log
+Minecraft-Server/*.log.gz
+
+# Keep the directory structure
+!Minecraft-Server/mods/.gitkeep
+!Minecraft-Server/config/.gitkeep
+!Minecraft-Server/logs/.gitkeep
+!Minecraft-Server/crash-reports/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
