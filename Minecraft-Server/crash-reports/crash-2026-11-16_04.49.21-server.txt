@@ -1,0 +1,536 @@
+---- Minecraft Crash Report ----
+// I'm sorry, Dave.
+
+Time: 2026-11-16 04:49:21
+Description: Watching Server
+
+java.lang.Error: Watchdog (Watching Server)
+	at knot//net.minecraft.world.level.chunk.PalettedContainer.get(PalettedContainer.java:147)
+	at knot//net.minecraft.world.level.chunk.PalettedContainer.get(PalettedContainer.java:141)
+	at knot//net.minecraft.world.level.chunk.LevelChunkSection.getBlockState(LevelChunkSection.java:45)
+	at knot//net.minecraft.server.level.ServerLevel.tickChunk(ServerLevel.java:539)
+	at knot//net.minecraft.server.level.ServerChunkCache.lambda$tickChunks$0(ServerChunkCache.java:394)
+	at knot//net.minecraft.server.level.ServerChunkCache$$Lambda/0x00000000502ed850.accept(Unknown Source)
+	at knot//net.minecraft.server.level.ChunkMap.lambda$forEachBlockTickingChunk$0(ChunkMap.java:987)
+	at knot//net.minecraft.server.level.ChunkMap$$Lambda/0x00000000502eda90.accept(Unknown Source)
+	at knot//net.minecraft.server.level.DistanceManager.forEachEntityTickingChunk(DistanceManager.java:185)
+	at knot//net.minecraft.server.level.ChunkMap.forEachBlockTickingChunk(ChunkMap.java:978)
+	at knot//net.minecraft.server.level.ServerChunkCache.tickChunks(ServerChunkCache.java:394)
+	at knot//net.minecraft.server.level.ServerChunkCache.tickChunks(ServerChunkCache.java:337)
+	at knot//net.minecraft.server.level.ServerChunkCache.tick(ServerChunkCache.java:318)
+	at knot//net.minecraft.server.level.ServerLevel.tick(ServerLevel.java:403)
+	at knot//net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1116)
+	at knot//net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:980)
+	at knot//net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:278)
+	at knot//net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1013)
+	at knot//net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:752)
+	at knot//net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:310)
+	at knot//net.minecraft.server.MinecraftServer$$Lambda/0x0000000050199250.run(Unknown Source)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Server Watchdog
+Stacktrace:
+	at knot//net.minecraft.world.level.chunk.PalettedContainer.get(PalettedContainer.java:147)
+	at knot//net.minecraft.world.level.chunk.PalettedContainer.get(PalettedContainer.java:141)
+	at knot//net.minecraft.world.level.chunk.LevelChunkSection.getBlockState(LevelChunkSection.java:45)
+	at knot//net.minecraft.server.level.ServerLevel.tickChunk(ServerLevel.java:539)
+	at knot//net.minecraft.server.level.ServerChunkCache.lambda$tickChunks$0(ServerChunkCache.java:394)
+	at knot//net.minecraft.server.level.ServerChunkCache$$Lambda/0x00000000502ed850.accept(Unknown Source)
+	at knot//net.minecraft.server.level.ChunkMap.lambda$forEachBlockTickingChunk$0(ChunkMap.java:987)
+	at knot//net.minecraft.server.level.ChunkMap$$Lambda/0x00000000502eda90.accept(Unknown Source)
+	at knot//net.minecraft.server.level.DistanceManager.forEachEntityTickingChunk(DistanceManager.java:185)
+	at knot//net.minecraft.server.level.ChunkMap.forEachBlockTickingChunk(ChunkMap.java:978)
+	at knot//net.minecraft.server.level.ServerChunkCache.tickChunks(ServerChunkCache.java:394)
+	at knot//net.minecraft.server.level.ServerChunkCache.tickChunks(ServerChunkCache.java:337)
+	at knot//net.minecraft.server.level.ServerChunkCache.tick(ServerChunkCache.java:318)
+	at knot//net.minecraft.server.level.ServerLevel.tick(ServerLevel.java:403)
+	at knot//net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1116)
+	at knot//net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:980)
+	at knot//net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:278)
+	at knot//net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1013)
+	at knot//net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:752)
+	at knot//net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:310)
+
+-- Thread Dump --
+Details:
+	Threads: 
+"DestroyJavaVM" prio=5 Id=55 RUNNABLE
+
+
+"Server thread" prio=5 Id=52 RUNNABLE
+	at knot//net.minecraft.world.level.chunk.PalettedContainer.get(PalettedContainer.java:147)
+	at knot//net.minecraft.world.level.chunk.PalettedContainer.get(PalettedContainer.java:141)
+	at knot//net.minecraft.world.level.chunk.LevelChunkSection.getBlockState(LevelChunkSection.java:45)
+	at knot//net.minecraft.server.level.ServerLevel.tickChunk(ServerLevel.java:539)
+	at knot//net.minecraft.server.level.ServerChunkCache.lambda$tickChunks$0(ServerChunkCache.java:394)
+	at knot//net.minecraft.server.level.ServerChunkCache$$Lambda/0x00000000502ed850.accept(Unknown Source)
+	at knot//net.minecraft.server.level.ChunkMap.lambda$forEachBlockTickingChunk$0(ChunkMap.java:987)
+	at knot//net.minecraft.server.level.ChunkMap$$Lambda/0x00000000502eda90.accept(Unknown Source)
+	at knot//net.minecraft.server.level.DistanceManager.forEachEntityTickingChunk(DistanceManager.java:185)
+	at knot//net.minecraft.server.level.ChunkMap.forEachBlockTickingChunk(ChunkMap.java:978)
+	at knot//net.minecraft.server.level.ServerChunkCache.tickChunks(ServerChunkCache.java:394)
+	at knot//net.minecraft.server.level.ServerChunkCache.tickChunks(ServerChunkCache.java:337)
+	at knot//net.minecraft.server.level.ServerChunkCache.tick(ServerChunkCache.java:318)
+	at knot//net.minecraft.server.level.ServerLevel.tick(ServerLevel.java:403)
+	at knot//net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1116)
+	at knot//net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:980)
+	at knot//net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:278)
+	at knot//net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1013)
+	at knot//net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:752)
+	at knot//net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:310)
+	at knot//net.minecraft.server.MinecraftServer$$Lambda/0x0000000050199250.run(Unknown Source)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+
+"IO-Worker-17" prio=5 Id=92 TIMED_WAITING on java.util.concurrent.SynchronousQueue$Transferer@65dd99f8
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.SynchronousQueue$Transferer@65dd99f8
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+	at java.base@25.0.5.0.3/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452)
+	at java.base@25.0.5.0.3/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194)
+	at java.base@25.0.5.0.3/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235)
+	at java.base@25.0.5.0.3/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+
+"IO-Worker-19" prio=5 Id=94 TIMED_WAITING on java.util.concurrent.SynchronousQueue$Transferer@65dd99f8
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.SynchronousQueue$Transferer@65dd99f8
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+	at java.base@25.0.5.0.3/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452)
+	at java.base@25.0.5.0.3/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194)
+	at java.base@25.0.5.0.3/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235)
+	at java.base@25.0.5.0.3/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+
+"FileSystemWatchService" daemon prio=5 Id=39 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.fs.LinuxWatchService.poll(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.fs.LinuxWatchService$Poller.run(LinuxWatchService.java:307)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+
+"FileSystemWatchService" daemon prio=5 Id=63 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.fs.LinuxWatchService.poll(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.fs.LinuxWatchService$Poller.run(LinuxWatchService.java:307)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+
+"Netty Epoll IO #0" daemon prio=5 Id=57 RUNNABLE
+	at knot//io.netty.channel.epoll.Native.epollWait0(Native Method)
+	at knot//io.netty.channel.epoll.Native.epollWait(Native.java:193)
+	at knot//io.netty.channel.epoll.EpollIoHandler.epollWait(EpollIoHandler.java:404)
+	at knot//io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:470)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at knot//io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1204)
+	at knot//io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.locks.ReentrantLock$NonfairSync@1dbea31b
+
+
+"Netty Epoll IO #1" daemon prio=5 Id=65 RUNNABLE
+	at knot//io.netty.channel.epoll.Native.epollWait0(Native Method)
+	at knot//io.netty.channel.epoll.Native.epollWait(Native.java:193)
+	at knot//io.netty.channel.epoll.EpollIoHandler.epollWait(EpollIoHandler.java:404)
+	at knot//io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:470)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at knot//io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1204)
+	at knot//io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.locks.ReentrantLock$NonfairSync@595d2fe9
+
+
+"Netty Epoll IO #2" daemon prio=5 Id=71 RUNNABLE
+	at knot//io.netty.channel.epoll.Native.epollWait0(Native Method)
+	at knot//io.netty.channel.epoll.Native.epollWait(Native.java:193)
+	at knot//io.netty.channel.epoll.EpollIoHandler.epollWait(EpollIoHandler.java:404)
+	at knot//io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:470)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at knot//io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1204)
+	at knot//io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.locks.ReentrantLock$NonfairSync@1548b8d4
+
+
+"Netty Epoll IO #3" daemon prio=5 Id=72 RUNNABLE
+	at knot//io.netty.channel.epoll.Native.epollWait0(Native Method)
+	at knot//io.netty.channel.epoll.Native.epollWait(Native.java:193)
+	at knot//io.netty.channel.epoll.EpollIoHandler.epollWait(EpollIoHandler.java:404)
+	at knot//io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:470)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at knot//io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1204)
+	at knot//io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.locks.ReentrantLock$NonfairSync@7d86771d
+
+
+"Netty Epoll IO #4" daemon prio=5 Id=73 RUNNABLE
+	at knot//io.netty.channel.epoll.Native.epollWait0(Native Method)
+	at knot//io.netty.channel.epoll.Native.epollWait(Native.java:193)
+	at knot//io.netty.channel.epoll.EpollIoHandler.epollWait(EpollIoHandler.java:404)
+	at knot//io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:470)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at knot//io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1204)
+	at knot//io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.locks.ReentrantLock$NonfairSync@4f897cb3
+
+
+"Netty Epoll IO #5" daemon prio=5 Id=74 RUNNABLE
+	at knot//io.netty.channel.epoll.Native.epollWait0(Native Method)
+	at knot//io.netty.channel.epoll.Native.epollWait(Native.java:193)
+	at knot//io.netty.channel.epoll.EpollIoHandler.epollWait(EpollIoHandler.java:404)
+	at knot//io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:470)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at knot//io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1204)
+	at knot//io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.locks.ReentrantLock$NonfairSync@7f9b20cc
+
+
+"Netty Epoll IO #6" daemon prio=5 Id=75 RUNNABLE
+	at knot//io.netty.channel.epoll.Native.epollWait0(Native Method)
+	at knot//io.netty.channel.epoll.Native.epollWait(Native.java:193)
+	at knot//io.netty.channel.epoll.EpollIoHandler.epollWait(EpollIoHandler.java:404)
+	at knot//io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:470)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at knot//io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1204)
+	at knot//io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.locks.ReentrantLock$NonfairSync@2fc5a9f3
+
+
+"Netty Epoll IO #7" daemon prio=5 Id=78 RUNNABLE
+	at knot//io.netty.channel.epoll.Native.epollWait0(Native Method)
+	at knot//io.netty.channel.epoll.Native.epollWait(Native.java:193)
+	at knot//io.netty.channel.epoll.EpollIoHandler.epollWait(EpollIoHandler.java:404)
+	at knot//io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:470)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at knot//io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1204)
+	at knot//io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.locks.ReentrantLock$NonfairSync@61350d89
+
+
+"Notification Thread" daemon prio=9 Id=21 RUNNABLE
+
+
+"Reference Handler" daemon prio=10 Id=13 RUNNABLE
+	at java.base@25.0.5.0.3/java.lang.ref.Reference.waitForReferencePendingList(Native Method)
+	at java.base@25.0.5.0.3/java.lang.ref.Reference.processPendingReferences(Reference.java:246)
+	at java.base@25.0.5.0.3/java.lang.ref.Reference$ReferenceHandler.run(Reference.java:208)
+
+
+"Server Watchdog" daemon prio=5 Id=58 RUNNABLE
+	at java.management@25.0.5.0.3/sun.management.ThreadImpl.dumpThreads0(Native Method)
+	at java.management@25.0.5.0.3/sun.management.ThreadImpl.dumpAllThreads(ThreadImpl.java:505)
+	at java.management@25.0.5.0.3/sun.management.ThreadImpl.dumpAllThreads(ThreadImpl.java:493)
+	at knot//net.minecraft.util.Util.dumpThreadInfo(Util.java:500)
+	at knot//net.minecraft.server.dedicated.ServerWatchdog.createWatchdogCrashReport(ServerWatchdog.java:79)
+	at knot//net.minecraft.server.dedicated.ServerWatchdog.run(ServerWatchdog.java:52)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+
+"Server console handler" daemon prio=5 Id=56 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/java.io.FileInputStream.readBytes(Native Method)
+	at java.base@25.0.5.0.3/java.io.FileInputStream.read(FileInputStream.java:281)
+	at java.base@25.0.5.0.3/java.lang.System$In.read(System.java:1872)
+	at java.base@25.0.5.0.3/java.io.BufferedInputStream.read1(BufferedInputStream.java:328)
+	at java.base@25.0.5.0.3/java.io.BufferedInputStream.read(BufferedInputStream.java:388)
+	-  locked java.io.BufferedInputStream@2cc4f8bb
+	at java.base@25.0.5.0.3/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:279)
+	at java.base@25.0.5.0.3/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:322)
+	at java.base@25.0.5.0.3/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:186)
+	-  locked java.io.InputStreamReader@7237cdc3
+	at java.base@25.0.5.0.3/java.io.InputStreamReader.read(InputStreamReader.java:183)
+	at java.base@25.0.5.0.3/java.io.BufferedReader.fill(BufferedReader.java:166)
+	at java.base@25.0.5.0.3/java.io.BufferedReader.readLine(BufferedReader.java:333)
+	-  locked java.io.InputStreamReader@7237cdc3
+	at java.base@25.0.5.0.3/java.io.BufferedReader.readLine(BufferedReader.java:400)
+	at knot//net.minecraft.server.dedicated.DedicatedServer$1.run(DedicatedServer.java:146)
+
+
+"Signal Dispatcher" daemon prio=9 Id=15 RUNNABLE
+
+
+"Finalizer" daemon prio=8 Id=14 WAITING on java.lang.ref.ReferenceQueue$Lock@cc0eddf
+	at java.base@25.0.5.0.3/java.lang.Object.wait0(Native Method)
+	-  waiting on java.lang.ref.ReferenceQueue$Lock@cc0eddf
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:389)
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:351)
+	at java.base@25.0.5.0.3/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:137)
+	at java.base@25.0.5.0.3/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:215)
+	at java.base@25.0.5.0.3/java.lang.ref.Finalizer$FinalizerThread.run(Finalizer.java:165)
+
+
+"Worker-Main-1" daemon prio=5 Id=44 WAITING on java.util.concurrent.ForkJoinPool@5956d608
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@5956d608
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"Worker-Main-3" daemon prio=5 Id=46 WAITING on java.util.concurrent.ForkJoinPool@5956d608
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@5956d608
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"WorldEdit-RecursiveDirectoryWatcher" daemon prio=5 Id=64 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@16b49137
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@16b49137
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+	at java.base@25.0.5.0.3/java.util.concurrent.LinkedBlockingDeque.takeFirst(LinkedBlockingDeque.java:486)
+	at java.base@25.0.5.0.3/java.util.concurrent.LinkedBlockingDeque.take(LinkedBlockingDeque.java:680)
+	at java.base@25.0.5.0.3/sun.nio.fs.AbstractWatchService.take(AbstractWatchService.java:118)
+	at knot//com.sk89q.worldedit.internal.util.RecursiveDirectoryWatcher.lambda$start$0(RecursiveDirectoryWatcher.java:178)
+	at knot//com.sk89q.worldedit.internal.util.RecursiveDirectoryWatcher$$Lambda/0x000000005018acf0.run(Unknown Source)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+
+"Common-Cleaner" daemon prio=8 Id=22 TIMED_WAITING on java.lang.ref.ReferenceQueue$Lock@58adb4ba
+	at java.base@25.0.5.0.3/java.lang.Object.wait0(Native Method)
+	-  waiting on java.lang.ref.ReferenceQueue$Lock@58adb4ba
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:389)
+	at java.base@25.0.5.0.3/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123)
+	at java.base@25.0.5.0.3/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201)
+	at java.base@25.0.5.0.3/jdk.internal.ref.CleanerImpl.run(CleanerImpl.java:146)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+
+"JNA Cleaner" daemon prio=5 Id=37 TIMED_WAITING on java.lang.ref.ReferenceQueue$Lock@5d18efb1
+	at java.base@25.0.5.0.3/java.lang.Object.wait0(Native Method)
+	-  waiting on java.lang.ref.ReferenceQueue$Lock@5d18efb1
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:389)
+	at java.base@25.0.5.0.3/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123)
+	at java.base@25.0.5.0.3/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201)
+	at knot//com.sun.jna.internal.Cleaner$CleanerThread.run(Cleaner.java:154)
+
+
+"MezzConfig File Watcher server" daemon prio=5 Id=40 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@7d310acb
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@7d310acb
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+	at java.base@25.0.5.0.3/java.util.concurrent.LinkedBlockingDeque.pollFirst(LinkedBlockingDeque.java:516)
+	at java.base@25.0.5.0.3/java.util.concurrent.LinkedBlockingDeque.poll(LinkedBlockingDeque.java:684)
+	at java.base@25.0.5.0.3/sun.nio.fs.AbstractWatchService.poll(AbstractWatchService.java:108)
+	at knot//net.mezzdev.config.modshade.net.mezzdev.filewatcher.FileWatcherThread.runIteration(FileWatcherThread.java:271)
+	at knot//net.mezzdev.config.modshade.net.mezzdev.filewatcher.FileWatcherThread.run(FileWatcherThread.java:221)
+
+
+"Minecraft Services Discovery" daemon prio=5 Id=43 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@43a9dcab
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@43a9dcab
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+	at java.base@25.0.5.0.3/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1166)
+	at java.base@25.0.5.0.3/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+
+"Timer hack thread" daemon prio=5 Id=42 TIMED_WAITING
+	at java.base@25.0.5.0.3/java.lang.Thread.sleepNanos0(Native Method)
+	at java.base@25.0.5.0.3/java.lang.Thread.sleepNanos(Thread.java:509)
+	at java.base@25.0.5.0.3/java.lang.Thread.sleep(Thread.java:540)
+	at knot//net.minecraft.util.Util$9.run(Util.java:1009)
+
+
+"Worker-Main-2" daemon prio=5 Id=45 TIMED_WAITING on java.util.concurrent.ForkJoinPool@5956d608
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@5956d608
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"WorldEdit Session Manager" daemon prio=5 Id=41 TIMED_WAITING on java.util.TaskQueue@7694bea7
+	at java.base@25.0.5.0.3/java.lang.Object.wait0(Native Method)
+	-  waiting on java.util.TaskQueue@7694bea7
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:389)
+	at java.base@25.0.5.0.3/java.util.TimerThread.mainLoop(Timer.java:569)
+	at java.base@25.0.5.0.3/java.util.TimerThread.run(Timer.java:522)
+
+
+Stacktrace:
+	at knot//net.minecraft.server.dedicated.ServerWatchdog.createWatchdogCrashReport(ServerWatchdog.java:95)
+	at knot//net.minecraft.server.dedicated.ServerWatchdog.run(ServerWatchdog.java:52)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+-- Performance stats --
+Details:
+	Random tick rate: 2000
+	Level stats: minecraft:overworld: players: 3, entities: 120,120,30,825,825,0,0 [minecraft:item:70,minecraft:falling_block:25,minecraft:villager:10,minecraft:player:3,minecraft:cat:2], block_entities: 44 [minecraft:mob_spawner:26,minecraft:vault:6,minecraft:hopper:6,minecraft:trial_spawner:3,minecraft:blast_furnace:2], block_ticks: 16648, fluid_ticks: 354, chunk_source: Chunks[S] W: 2585 E: 120,120,30,825,825,0,0,
+minecraft:the_end: players: 0, entities: 0,0,0,0,0,0,0 [], block_entities: 0 [], block_ticks: 0, fluid_ticks: 0, chunk_source: Chunks[S] W: 0 E: 0,0,0,0,0,0,0,
+minecraft:the_nether: players: 0, entities: 0,0,0,0,0,0,0 [], block_entities: 0 [], block_ticks: 0, fluid_ticks: 0, chunk_source: Chunks[S] W: 0 E: 0,0,0,0,0,0,0
+
+-- System Details --
+Details:
+	Minecraft Version: 26.3
+	Minecraft Version ID: 26.3
+	Operating System: Linux (amd64) version 6.8.0-149-generic
+	Java Version: 25.0.5.0.3, Ubuntu
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Ubuntu
+	Memory: 1912277144 bytes (1823 MiB) / 4294967296 bytes (4096 MiB) up to 6442450944 bytes (6144 MiB)
+	Memory (heap): init: 4096MiB, used: 2269MiB, committed: 4096MiB, max: 6144MiB
+	Memory (non-heap): init: 007MiB, used: 205MiB, committed: 207MiB, max: 000MiB
+	CPUs: 4
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i3-7100U CPU @ 2.40GHz
+	Identifier: Intel64 Family 6 Model 142 Stepping 9
+	Microarchitecture: Amber Lake
+	Frequency (GHz): 2.40
+	Number of physical packages: 1
+	Number of physical CPUs: 2
+	Number of logical CPUs: 4
+	Graphics card #0 name: HD Graphics 620
+	Graphics card #0 vendor: Intel Corporation (0x8086)
+	Graphics card #0 VRAM (MiB): 256.00
+	Graphics card #0 deviceId: 0x5916
+	Graphics card #0 versionInfo: unknown
+	Virtual memory max (MiB): 10035.25
+	Virtual memory used (MiB): 4349.39
+	Swap memory total (MiB): 4096.00
+	Swap memory used (MiB): 0.00
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 73238.38, total: 100220.93
+	Space in storage for workdir (MiB): available: 73238.38, total: 100220.93
+	Operating System Version: GNU/Linux Ubuntu 24.04.5 LTS (Noble Numbat) build 6.8.0-149-generic
+	Process Elevated: false
+	Process Loads: Uptime: 815s, user: 587s (72.05%), kernel: 24s (2.92%), total: 611s (74.98%)
+	Process Virtual Size (MiB): 9947.82
+	Process Resident Size (MiB): 3396.58
+	JVM Flags: 3 total; -Xms4G -Xmx6G -XX:+UseG1GC
+	Debug Flags: 0 total; 
+	Fabric Mods: 
+		axiom: Axiom 6.1.5
+			com_moulberry_axiomclientapi-unobf: axiomclientapi-unobf 1.0.91
+			com_moulberry_mixinconstraints: mixinconstraints 1.0.9
+			lattice: Lattice 2.2.0
+		fabric-api: Fabric API 0.166.2+26.3
+			fabric-advancement-api-v1: Fabric Advancement API (v1) 1.0.1+38c7a2d55d
+			fabric-api-base: Fabric API Base 2.0.6+fcdff87f5d
+			fabric-api-lookup-api-v1: Fabric API Lookup API (v1) 2.0.24+3434d6d95d
+			fabric-biome-api-v1: Fabric Biome API (v1) 20.2.0+423307765d
+			fabric-block-api-v1: Fabric Block API (v1) 3.1.0+0ae6f9115d
+			fabric-block-getter-api-v2: Fabric BlockGetter API (v2) 2.0.9+3434d6d95d
+			fabric-command-api-v2: Fabric Command API (v2) 3.1.2+fcdff87f5d
+			fabric-content-registries-v0: Fabric Content Registries (v0) 15.0.7+74ed1ea55d
+			fabric-convention-tags-v2: Fabric Convention Tags (v2) 4.10.5+187b64905d
+			fabric-crash-report-info-v1: Fabric Crash Report Info (v1) 1.0.7+fcdff87f5d
+			fabric-creative-tab-api-v1: Fabric Creative Tab API (v1) 5.0.22+fcdff87f5d
+			fabric-data-attachment-api-v1: Fabric Data Attachment API (v1) 2.2.35+af2d4d095d
+			fabric-data-generation-api-v1: Fabric Data Generation API (v1) 27.4.3+187b64905d
+			fabric-debug-api-v1: Fabric Debug API (v1) 1.0.5+5af7744b5d
+			fabric-dimensions-v1: Fabric Dimensions API (v1) 5.1.20+5af7744b5d
+			fabric-entity-events-v1: Fabric Entity Events (v1) 6.0.4+3434d6d95d
+			fabric-events-interaction-v0: Fabric Events Interaction (v0) 5.3.10+b9b88df45d
+			fabric-game-rule-api-v1: Fabric Game Rule API (v1) 4.0.10+3434d6d95d
+			fabric-item-api-v1: Fabric Item API (v1) 14.8.1+8f511c9f5d
+			fabric-lifecycle-events-v1: Fabric Lifecycle Events (v1) 4.1.9+ffef5f675d
+			fabric-loot-api-v3: Fabric Loot API (v3) 4.0.9+4068fd645d
+			fabric-menu-api-v1: Fabric Menu API (v1) 2.0.31+ed66f0a35d
+			fabric-message-api-v1: Fabric Message API (v1) 7.1.0+3e5b46335d
+			fabric-networking-api-v1: Fabric Networking API (v1) 6.4.1+c58129785d
+			fabric-object-builder-api-v1: Fabric Object Builder API (v1) 24.1.13+e2f63d3e5d
+			fabric-particles-v1: Fabric Particles (v1) 5.0.28+3434d6d95d
+			fabric-permission-api-v1: Fabric Permission API (v1) 1.0.8+fcdff87f5d
+			fabric-recipe-api-v1: Fabric Recipe API (v1) 10.0.12+b9b88df45d
+			fabric-registry-sync-v0: Fabric Registry Sync (v0) 8.0.5+1ca9f6365d
+			fabric-rendering-fluids-v1: Fabric Rendering Fluids (v1) 6.0.6+3434d6d95d
+			fabric-resource-conditions-api-v1: Fabric Resource Conditions API (v1) 6.2.1+fd3b1d565d
+			fabric-resource-loader-v0: Fabric Resource Loader (v0) 3.3.27+4fc5413f5d
+			fabric-resource-loader-v1: Fabric Resource Loader (v1) 3.1.0+5af7744b5d
+			fabric-serialization-api-v1: Fabric Serialization API (v1) 2.0.8+bb0d41e65d
+			fabric-tag-api-v1: Fabric Tag API (v1) 2.1.11+fcdff87f5d
+			fabric-transfer-api-v1: Fabric Transfer API (v1) 8.0.27+c8357e785d
+			fabric-transitive-access-wideners-v1: Fabric Transitive Access Wideners (v1) 8.1.17+e2f63d3e5d
+		fabricloader: Fabric Loader 0.20.1
+			mixinextras: MixinExtras 0.5.5
+		java: OpenJDK 64-Bit Server VM 25
+		jei: Just Enough Items 31.14.0.72
+		mezz_config: MezzConfig 0.7.1
+		minecraft: Minecraft 26.3
+		worldedit: WorldEdit 7.4.6+7648-00664b0
+			worldeditcui_protocol: WorldEditCUI Protocol (Fabric) 4.0.3
+	Server Running: true
+	Player Count: 3 / 20; [ServerPlayer['Gh0sty20'/15, l='ServerLevel[CHRIMUH]', x=11.65, y=64.00, z=-3473.96], ServerPlayer['Jackson_itb'/46, l='ServerLevel[CHRIMUH]', x=-41.97, y=72.91, z=-3539.11], ServerPlayer['Cdog782'/89, l='ServerLevel[CHRIMUH]', x=10.04, y=98.07, z=-3548.70]]
+	Active Data Packs: vanilla, axiom, fabric-convention-tags-v2
+	Available Data Packs: axiom, fabric-convention-tags-v2, minecart_improvements, redstone_experiments, trade_rebalance, vanilla
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	World Seed: -1269255433279391639
+	Suppressed Exceptions: ~~NONE~~
+	Is Modded: Definitely; Server brand changed to 'fabric'
+	Type: Dedicated Server
